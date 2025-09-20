@@ -1,0 +1,11 @@
+Quản lý Nhân viên và Phòng ban
+
+Công ty ABC có hệ thống quản lý nhân viên và phòng ban. Yêu cầu:
+1. Tạo bảng Departments và Employees.
+2. Tạo View để xem danh sách nhân viên kèm tên phòng ban.
+3. Minh họa tình huống sử dụng View.
+4. Trình bày các loại Function trong SQL Server.
+5. Viết Function xử lý dữ liệu (ví dụ: tính tuổi nhân viên từ ngày sinh).
+6. Trình bày ưu nhược điểm khi dùng Stored Procedure.
+7. Tạo và gọi Stored Procedure bằng query và tool (SQL Server Management Studio).
+8. Viết Stored Procedure có tham số đầu vào và logic xử lý.
